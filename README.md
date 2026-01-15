@@ -320,7 +320,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Nidhal Elkebir** - *Initial work* - [YourGitHub](https://github.com/nidhalelkebir)
+- **Nidhal Elkebir** - *Initial work* - [Github](https://github.com/nidhalelkebir)
 
 ## 🙏 Acknowledgments
 
