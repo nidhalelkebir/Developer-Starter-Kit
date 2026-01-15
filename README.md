@@ -320,20 +320,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Nidhal Elkebir** - *Initial work* - [YourGitHub](https://github.com/yourusername)
+- **Nidhal Elkebir** - *Initial work* - [YourGitHub](https://github.com/nidhalelkebir)
 
 ## 🙏 Acknowledgments
 
 - Thanks to all contributors
 - Inspired by industry best practices
 - Built with ❤️ by the community
-
-## 📞 Support
-
-- 📧 Email: support@yourproject.com
-- 💬 Discord: [Join our server](https://discord.gg/yourserver)
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/your-project/issues)
-
----
 
 **Happy Coding! 🎉**
